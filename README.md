@@ -6,9 +6,11 @@ In the archive: [1970-1979/1970-1979/J Fong at console (brochure)](https://wardb
 
 Photos, scans, PDFs and drawings are here with their notes (`.md`: date, origin and the text read from each page).
 
-## 2 files
+## 1 files
 
-- [1970 - 1970-1979 - Ward Beck Systems staring J Fong.jpg](1970%20-%201970-1979%20-%20Ward%20Beck%20Systems%20staring%20J%20Fong.jpg)
+<a href="1970%20-%201970-1979%20-%20Ward%20Beck%20Systems%20staring%20J%20Fong.jpg"><img src="1970%20-%201970-1979%20-%20Ward%20Beck%20Systems%20staring%20J%20Fong.jpg" width="420" alt="1970 - 1970-1979 - Ward Beck Systems staring J Fong.jpg"></a>
+
+[1970 - 1970-1979 - Ward Beck Systems staring J Fong.jpg](1970%20-%201970-1979%20-%20Ward%20Beck%20Systems%20staring%20J%20Fong.jpg) · [notes](1970%20-%201970-1979%20-%20Ward%20Beck%20Systems%20staring%20J%20Fong.jpg.md)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
